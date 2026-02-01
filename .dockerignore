@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.env
+sessions/*
+!sessions/.gitkeep
+.wwebjs_cache
+.wwebjs_auth
+*.log
+.DS_Store

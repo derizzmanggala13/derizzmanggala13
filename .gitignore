@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment files (JANGAN upload .env asli)
+.env
+
+# WhatsApp session data
+sessions/*
+!sessions/.gitkeep
+.wwebjs_cache/
+.wwebjs_auth/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
